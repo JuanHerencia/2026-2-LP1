@@ -1,0 +1,4 @@
+1|Estudiar para el Examen Final de SW303-Lenguaje C
+2|Revisar y practicar los programas del temario de la semana 16
+3|Hacer modificaciones a los programas para reforzar conceptos
+4|Revisar los conceptos fundamentales de estructuras de datos y punteros en C

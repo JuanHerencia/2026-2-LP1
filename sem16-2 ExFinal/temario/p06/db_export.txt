@@ -1,0 +1,3 @@
+101|Teclado Mecanico|50
+102|Mouse Inalambrico|120
+103|Monitor 24 Pulgadas|15
